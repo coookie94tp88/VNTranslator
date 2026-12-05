@@ -43,14 +43,12 @@
 本專案使用 Windows 內建的 .NET Framework 64 位元 C# 編譯器（`csc.exe`），無需安裝 Visual Studio 或任何 NuGet 套件即可於數秒內完成編譯：
 
 ```powershell
-git clone https://github.com/<你的帳號>/VNTranslator.git
+git clone https://github.com/coookie94tp88/VNTranslator.git
 cd VNTranslator
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
 
 編譯成功後會在專案根目錄產生獨立執行檔 `VNTranslator.exe`，直接雙擊即可啟動。
-
-> 程式執行時會自動在同目錄產生 `config.json` 儲存你的設定（已列入 `.gitignore`，不會被上傳至 GitHub，確保 API Key 安全）。設定欄位範例可參考 [`config.example.json`](./config.example.json)。
 
 ---
 
