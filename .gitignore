@@ -1,0 +1,56 @@
+# ==========================================
+# Sensitive / Local User Configuration
+# (NEVER commit config.json — it may contain API keys!)
+# ==========================================
+config.json
+*.local.json
+.env
+.env.*
+
+# ==========================================
+# Compiled Binaries & Build Outputs
+# (Distribute prebuilt binaries via GitHub Releases)
+# ==========================================
+VNTranslator.exe
+*.exe
+*.dll
+*.pdb
+*.cache
+bin/
+obj/
+dist/
+build/
+release/
+
+# ==========================================
+# Archives & Temporary Files
+# ==========================================
+*.zip
+*.rar
+*.7z
+*.log
+*.tmp
+*.bak
+
+# ==========================================
+# Python (Offline NMT Worker)
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# ==========================================
+# IDE / Editor / OS Files
+# ==========================================
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln.docstates
+Thumbs.db
+Desktop.ini
+.DS_Store
